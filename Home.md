@@ -1,5 +1,5 @@
 # SaladBind
-This guide is applicable to version v1.7.9.beta-3 (EvadeMaster/SaladBind-1) or higher
+This guide is applicable to version v1.7.9.dev-4 (EvadeMaster/SaladBind-1) or higher
 
 ## Advanced Settings
 ### BypassGPUChecks
@@ -17,3 +17,6 @@ This option allow you to switch between **main** and **dev** branch
 This option allow you to change Discord Application ID
 #### Bug
 * This feature have not been tested
+
+### Change Discord RPC status
+This option allow you to change your Discord RPC status
