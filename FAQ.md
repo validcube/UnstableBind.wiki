@@ -1,4 +1,3 @@
-# FAQ
 This has been copied from [WikiLIT/SaladBind](https://web.archive.org/web/20220518225746/https://wiki.litdevs.org/wiki/SaladBind/FAQ)
 Welcome to the UnstableBind FAQ page. We hope your questions are answered here. This FAQ is written by Vukky, vtheskeleton, HaveFUNRICH, and other contributors from WikiLIT.
 
