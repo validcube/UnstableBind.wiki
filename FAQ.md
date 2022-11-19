@@ -1,5 +1,6 @@
-This has been copied from [WikiLIT/SaladBind](https://web.archive.org/web/20220518225746/https://wiki.litdevs.org/wiki/SaladBind/FAQ)
-Welcome to the UnstableBind FAQ page. We hope your questions are answered here. This FAQ is written by Vukky, vtheskeleton, HaveFUNRICH, and other contributors from WikiLIT.
+Welcome to the UnstableBind FAQ page. We hope your questions are answered here. 
+
+This FAQ is written by Vukky, vtheskeleton, HaveFUNRICH, and other contributors from [WikiLIT]([WikiLIT/SaladBind](https://web.archive.org/web/20220518225746/https://wiki.litdevs.org/wiki/SaladBind/FAQ)).
 
 This content is licensed under `CC-BY-SA 4.0` https://creativecommons.org/licenses/by-sa/4.0/
 
