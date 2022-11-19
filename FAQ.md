@@ -67,9 +67,7 @@ Miner will be regularly updated every 2 weeks in UnstableBind unless the update 
 Make sure that you are using the "Start mining" menu option instead of "Start latest miner". Start latest miner skips all the checks so you can get to mining.
 
 #### How do I unlock my LHR card?
-This is done automatically if you are using T-Rex, PhoenixMiner, NBMiner, or lolMiner.
-
-If you want to unlock LHR 100%, run SaladBind as an administrator or open terminal, go to SaladBind directory and type in ./sudo saladbind-{linux/macos}
+This is done automatically if you are using the latest driver as Nvidia has removed LHR restrictions on RTX cards.
 
 #### The miner is telling me to run as Admin, what do I do!?
 This happens when the miner doesn't have the administrative power to apply MSR mod, unlock GPU, etc, to get administrative power, we recommend that you try the step below.
