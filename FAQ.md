@@ -4,7 +4,12 @@ This FAQ is written by Vukky, vtheskeleton, HaveFUNRICH, and other contributors 
 
 This content is licensed under `CC-BY-SA 4.0` https://creativecommons.org/licenses/by-sa/4.0/
 
-## How to use the program
+## ⚠️ Important
+
+### When will UnstableBind reach end-of-life?
+UnstableBind will reach a maturity state and will be archived on January 1st, 2023.
+
+## 📜 How to use the program
 
 #### Where can I download SaladBind?
 You can download SaladBind on [GitHub](https://github.com/EvadeMaster/UnstableBind/releases). If you use macOS or Linux, please also read the [special installation instructions](https://github.com/EvadeMaster/UnstableBind#installation).
@@ -38,7 +43,7 @@ Please send us feedback here! https://github.com/EvadeMaster/UnstableBind/issues
 #### I can't paste!
 On Windows, you need to right-click or Ctrl+Shift+V to paste.
 
-## Salad integrations
+## ✨ Salad integrations
 
 #### Should I mine on Salad at the same time?
 No. This will result in two miners fighting for 100% of your GPU.
@@ -46,7 +51,7 @@ No. This will result in two miners fighting for 100% of your GPU.
 #### Will the money go to Salad? Will I get my XP?
 Yes, that's the point. You can see your earned balance in the Salad app, just like normal.
 
-## Miner issues
+## 🔧 Miner issues
 
 #### I got an "out of memory" error.
 You should stop mining on Salad if it is mining. If it didn't go away, your GPU is probably too weak to run the algorithm you are attempting to run.
