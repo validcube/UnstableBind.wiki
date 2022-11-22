@@ -1,4 +1,4 @@
-# Donate to LIT Devs
+# ✨ Donate to LIT Devs
 
 LIT Devs originally created SaladBind, but are no longer related to it in any way.
 
