@@ -4,7 +4,7 @@ Please remember that the GitHub [Community Guidelines](https://docs.github.com/e
 
 Violating these repeatedly may result in being blocked from contributing and/or being banned from GitHub. Constructive contributions are important to us. Thank you!
 
-## 🛠️ Contributing code
+## 💻 Contributing code
 
 ### Setting up the environment
 
