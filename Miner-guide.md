@@ -9,7 +9,7 @@ This content is licensed under `CC-BY-SA 4.0` https://creativecommons.org/licens
 ### When will UnstableBind reach end-of-life?
 UnstableBind will reach a maturity state and will be archived on January 1st, 2023.
 
-## Miners
+## ⛏️ Miners
 
 Miner | Supported algorithms | Supported brands | Developer fees*
 -- | -- | -- | --
@@ -22,7 +22,7 @@ XMrig | KawPow, RandomX (CPU), Ghostrider | Any | 1%
 
 *Refers to how much of your mining rewards go to the developers of the miners.
 
-## Algorithms
+## 🪙 Algorithms
 
 Keep in mind that if you have an LHR (Lite Hash Rate) GPU, these recommendations may not apply.
 
@@ -31,7 +31,7 @@ Keep in mind that if you have an LHR (Lite Hash Rate) GPU, these recommendations
 * 3-6GB of VRAM: Etchash (Ethereum Classic)
 * 2GB of VRAM: EQUI144_5 (Bitcoin Gold)
 
-## Pools
+## 💻 Pools
 ### Prohashing
 Prohashing is recommended if you have it as an option. It has stable earnings and quick updates, and it is the primary pool used by Salad. You will get spikes from Ethereum gas spikes.
 
@@ -41,5 +41,5 @@ NiceHash is good if you know you're going to be mining for short periods of time
 ### Ethermine
 Good for longer sessions. Earnings can be unstable. Can take up to 30 minutes for earnings to start appearing on Salad.
 
-## Region
+## 🌐 Region
 Simply select the region closest to you.
