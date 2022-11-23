@@ -1,13 +1,15 @@
 Welcome to the UnstableBind FAQ page. We hope your questions are answered here. 
 
-This FAQ is written by Vukky, vtheskeleton, HaveFUNRICH, and other contributors from [WikiLIT]([WikiLIT/SaladBind](https://web.archive.org/web/20220518225746/https://wiki.litdevs.org/wiki/SaladBind/FAQ)).
+This FAQ is written by Vukky, vtheskeleton, HaveFUNRICH, and other contributors from [WikiLIT]([WikiLIT/SaladBind](https://web.archive.org/web/20220518225746/https://wiki.litdevs.org/wiki/SaladBind/FAQ)). (external site)
 
-This content is licensed under `CC-BY-SA 4.0` https://creativecommons.org/licenses/by-sa/4.0/
+This content is licensed under `CC-BY-SA 4.0` https://creativecommons.org/licenses/by-sa/4.0/ (external site)
 
 ## ⚠️ Important
 
 ### When will UnstableBind reach end-of-life?
 UnstableBind will reach a maturity state and will be archived on January 1st, 2023.
+
+### This page contains a link to an external site.
 
 ## 📜 How to use the program
 
@@ -15,7 +17,7 @@ UnstableBind will reach a maturity state and will be archived on January 1st, 20
 You can download SaladBind on [GitHub](https://github.com/EvadeMaster/UnstableBind/releases). If you use macOS or Linux, please also read the [special installation instructions](https://github.com/EvadeMaster/UnstableBind#installation).
 
 #### Is SaladBind illegal where I live?
-As of 21 January 2022, using Salad and/or SaladBind is illegal in [Algeria](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Algeria), [Egypt](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Egypt), [Morocco](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Morocco), [Bolivia](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Bolivia), [Bangladesh](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Bangladesh), [Nepal](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Nepal), [Kosovo](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Kosovo), and [China](https://en.wikipedia.org/wiki/Cryptocurrency_legality#China), but not [Hong Kong](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Hong_Kong). [India](https://en.wikipedia.org/wiki/Cryptocurrency_legality#India) has plans to make it illegal, but it is not illegal yet.
+As of 21 January 2022, using Salad and/or SaladBind is illegal in [Algeria](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Algeria), [Egypt](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Egypt), [Morocco](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Morocco), [Bolivia](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Bolivia), [Bangladesh](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Bangladesh), [Nepal](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Nepal), [Kosovo](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Kosovo), and [China](https://en.wikipedia.org/wiki/Cryptocurrency_legality#China), but not [Hong Kong](https://en.wikipedia.org/wiki/Cryptocurrency_legality#Hong_Kong). [India](https://en.wikipedia.org/wiki/Cryptocurrency_legality#India) has plans to make it illegal, but it is not illegal yet. 
 
 Refer to [Wikipedia's list on cryptocurrency legality](https://web.archive.org/web/20220518225746/https://en.wikipedia.org/wiki/Cryptocurrency_legality) for updated information.
 
