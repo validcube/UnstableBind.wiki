@@ -1,8 +1,8 @@
 Welcome to the SaladBind miner guide, where we will teach you about configurations you can use.
 
-This FAQ is written by Vukky, vtheskeleton, and other contributors from [WikiLIT - Miner guide](https://web.archive.org/web/20220216041732/https://wiki.litdevs.org/wiki/SaladBind/Miner_guide).
+This FAQ is written by Vukky, vtheskeleton, and other contributors from [WikiLIT - Miner guide](https://web.archive.org/web/20220216041732/https://wiki.litdevs.org/wiki/SaladBind/Miner_guide). (external site)
 
-This content is licensed under `CC-BY-SA 4.0` https://creativecommons.org/licenses/by-sa/4.0/
+This content is licensed under `CC-BY-SA 4.0` https://creativecommons.org/licenses/by-sa/4.0/ (external site)
 
 ## ⚠️ Important
 
@@ -26,9 +26,9 @@ XMrig | KawPow, RandomX (CPU), Ghostrider | Any | 1%
 
 Keep in mind that if you have an LHR (Lite Hash Rate) GPU, these recommendations may not apply.
 
-* Over 4GB of VRAM: Ethash (Ethereum)
-* 4GB of VRAM: KawPow (Ravencoin)
-* 3GB of VRAM: Etchash (Ethereum Classic)
+* Over 8GB of VRAM: Octopus
+* 4-7GB of VRAM: KawPow (Ravencoin)
+* 3-6GB of VRAM: Etchash (Ethereum Classic)
 * 2GB of VRAM: EQUI144_5 (Bitcoin Gold)
 
 ## Pools
