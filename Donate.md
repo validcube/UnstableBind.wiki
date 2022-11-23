@@ -2,7 +2,7 @@
 
 LIT Devs originally created SaladBind, but are no longer related to it in any way.
 
-You can check out what they do now [here](https://litdevs.org).
+You can check out what they do now [here](https://litdevs.org). (external site)
 
 ## Cryptocurrency
 
