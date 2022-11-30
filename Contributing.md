@@ -40,9 +40,13 @@ If you're going to make your own announcement, increment the number in "number" 
 Here are links to the miners listed in `./internal/miner.json`
 
 **T-Rex**: https://github.com/trexminer/T-Rex/releases
+
 **NBMiner**: https://github.com/NebuTech/NBMiner/releases
+
 **TeamRedMiner**: https://github.com/todxx/teamredminer/releases
+
 **lolMiner**: https://github.com/Lolliedieb/lolMiner-releases/releases
+
 **XMRig**: https://github.com/xmrig/xmrig/releases
 
 ### Contributing to DAG-size.
