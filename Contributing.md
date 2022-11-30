@@ -39,11 +39,11 @@ If you're going to make your own announcement, increment the number in "number" 
 
 Here are links to the miners listed in `./internal/miner.json`
 
-#### T-Rex: https://github.com/trexminer/T-Rex/releases
-#### NBMiner: https://github.com/NebuTech/NBMiner/releases
-#### TeamRedMiner: https://github.com/todxx/teamredminer/releases
-#### lolMiner: https://github.com/Lolliedieb/lolMiner-releases/releases
-#### XMRig: https://github.com/xmrig/xmrig/releases
+**T-Rex**: https://github.com/trexminer/T-Rex/releases
+**NBMiner**: https://github.com/NebuTech/NBMiner/releases
+**TeamRedMiner**: https://github.com/todxx/teamredminer/releases
+**lolMiner**: https://github.com/Lolliedieb/lolMiner-releases/releases
+**XMRig**: https://github.com/xmrig/xmrig/releases
 
 ### Contributing to DAG-size.
 > I won't be accepting DAG-size-related updates any time soon, as this [little helper](https://github.com/EvadeMaster/UnstableBind/actions/workflows/dagsize.yml) is still working. 
