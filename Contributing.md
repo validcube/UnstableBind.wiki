@@ -8,7 +8,7 @@ Violating these repeatedly may result in being blocked from contributing and/or 
 
 ### Setting up the environment
 
-You'll need to install [Node.js](https://nodejs.org). (external site)
+You'll need to install [Node.js](https://nodejs.org) (external site), the LTS version is recommended.
 
 Once you have cloned the repository, open a terminal in your folder and run `npm install`.
 
