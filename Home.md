@@ -13,7 +13,7 @@ UnstableBind has reached the "Maintenance" state, this state is when I won't be 
 ### Miner Update
 Miner updates will occur every 14 days or 2 weeks unless critical patches, I can't guarantee that I will immediately bump the miner version because I do have a life outside of GitHub.
 
-### DAG-size update
+### DAG-size Update
 DAG-size updates will occur every 7 days or a week, and these updates are done automatically by GitHub Actions.
 
 ## 📞 Contact
