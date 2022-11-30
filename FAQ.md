@@ -58,7 +58,7 @@ Yes, that's the point. You can see your earned balance in the Salad app, just li
 #### I got an "out of memory" error.
 You should stop mining on Salad if it is mining. If it didn't go away, your GPU is probably too weak to run the algorithm you are attempting to run.
 
-#### My miner's hashrate goes down!
+#### My miner's hash-rate goes down!
 This is probably Salad's autostart feature. Disable it in Salad's "Desktop settings".
 
 #### I'm not getting money faster!
@@ -71,18 +71,20 @@ To be honest, this is hard to estimate. You could try Googling around, but you m
 Miner will be regularly updated every 2 weeks in UnstableBind unless the update contains critical fixes.
 
 #### You announced a new miner update, but it's not installing!
-Make sure that you are using the "Start mining" menu option instead of "Start latest miner". Start latest miner skips all the checks so you can get to mining.
+Make sure that you're using the "Start mining" menu option instead of "Start latest miner". Start latest miner skips all the checks so you can get to mining.
 
 #### How do I unlock my LHR card?
-This is done automatically if you are using the latest driver as Nvidia has removed LHR restrictions on RTX cards.
+This is done automatically if you're using the latest driver. Good news for you, Nvidia has removed LHR restrictions on RTX cards.
 
-#### The miner is telling me to run as Admin, what do I do!?
-This happens when the miner doesn't have the administrative power to apply MSR mod, unlock GPU, etc, to get administrative power, we recommend that you try the step below.
+#### The miner is telling me to run as Admin, what should I do!?
+This happens when the miner doesn't have the administrative power to apply all sort of goodies, to get administrative power, you need to run the software as administrator. Try the following step below if you find yourself stuck.
 
-##### Windows
+**On Windows**
+
 Right-Click on SaladBind and click Run as Administrator.
 
-##### Linux & macOS
+**On Linux & macOS**
+
 ! Do not literally type out {linux/macos}, please choose the correct operating system. !
 
-Open Terminal, navigate to where SaladBind located, and type sudo ./saladbind-{linux/macos}.
+Open Terminal, navigate to where SaladBind is located and type sudo ./saladbind-{linux/macos}.
