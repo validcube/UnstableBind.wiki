@@ -13,9 +13,8 @@ UnstableBind will reach a maturity state and will be archived on January 1st, 20
 
 Miner | Supported algorithms | Supported brands | Developer fees*
 -- | -- | -- | --
-PhoenixMiner | Ethash, Etchash | AMD, NVIDIA | 0.65%
 T-Rex | Ethash, Etchash, KawPow | NVIDIA | 1%
-NBMiner | Ethash, Etchash, KawPow, beamv3 | AMD, NVIDIA | 1% Et(c)hash, 2% others
+NBMiner | Ethash, Etchash, KawPow, beamV3 | AMD, NVIDIA | 1% Et(c)hash, 2% others
 TeamRedMiner | Ethash, Etchash, KawPow | AMD | 1% Et(c)hash, 2% KawPow
 lolMiner | EQUI144_5 | AMD, NVIDIA | 1%
 XMrig | KawPow, RandomX (CPU), Ghostrider | Any | 1%
