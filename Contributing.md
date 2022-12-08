@@ -25,7 +25,7 @@ If you want to try out your changes with a real binary, you can compile SaladBin
 ### Writing your own announcement!
 If you're going to make your own announcement, increment the number in "number" by 1, It is not that important. :)
 
-*You can put anything in the number value, like `"number": "1 - EvadeMaster/UnstableBind at Vanilla branch"` and it will show `Announcement - No.1 - EvadeMaster/UnstableBind at Vanilla branch`.*
+*You can put anything in the number value, like `"number": "No.1 - EvadeMaster/UnstableBind at Vanilla branch"` and it will show `Announcement - No.1 - EvadeMaster/UnstableBind at Vanilla branch`.*
 
 ![image](https://user-images.githubusercontent.com/93124920/191002509-8ec5dca1-c722-498d-86c6-efcaae099c89.png)
 
