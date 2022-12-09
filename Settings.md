@@ -36,4 +36,4 @@ If StableBind broke because of this option, delete the SaladBind Configuration f
 ### Overview
 * Added on: `StableBind v1.8.0`
 
-This option was meant for (internally) testing new value
+This option was meant for (internally) testing new values. This option will just display Node.js version (that was used to build SaladBind), SaladBind version, `isDev`, `SecProtocol`, `debugWarnings`, `bypassGPUChecks` and more, Just all the nerds stuff.
