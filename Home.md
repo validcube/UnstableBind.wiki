@@ -27,7 +27,7 @@ Public email: havefunrich@outlook.com
 Discord: NullCube#0884
 
 ### For inquiries that include legalese stuff
-ℹ️ I will respond to you, usually in under 2-4 business days, Don't contact me under general inquiries because I *probably* guarantee I won't respond.
+ℹ️ I will respond to you, usually in under 2-4 days, Don't contact me under general inquiries because I *probably* guarantee I won't respond.
 
 Public email: havefunrich1@gmail.com*
 
