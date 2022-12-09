@@ -22,6 +22,9 @@ If you want to try out your changes with a real binary, you can compile SaladBin
 2. Your compiled binary will be in the `bin` folder
 
 ## 🔧 Contributing to under-the-hood stuff!
+### Note:
+* `pools.json` is (still in-use for Stratum Security protocol) and reversed for compatibility with older versions of SaladBind and detivatives.
+* `pools-v2.json` is `pools.json` but switched from NiceHash Stratum to NiceHash SSL.
 ### Writing your own announcement!
 If you're going to make your own announcement, increment the number in "number" by 1, It is not that important. :)
 
