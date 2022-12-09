@@ -32,3 +32,8 @@ It is highly recommended that you use SSL over Stratum, Stratum sends all messag
 It is extremely recommended that you use `Vanilla` branch unless you know what you're doing! Switching to `dev` branch might break your StableBind installation.
 
 If StableBind broke because of this option, delete the SaladBind Configuration file
+
+### Overview
+* Added on: `StableBind v1.8.0`
+
+This option was meant for (internally) testing new value
