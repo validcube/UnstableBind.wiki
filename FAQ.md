@@ -13,6 +13,16 @@ UnstableBind will reach a maturity state and will be archived on January 1st, 20
 
 ## 📜 How to use the program
 
+#### When will the update occur?
+##### Software Update
+UnstableBind has reached the "Maintenance" state, this state is when I won't be focusing on adding features, but instead focusing on maintaining the software. although If I was to release it, it would usually be every 2 weeks.
+
+##### Miner Update
+Miner updates will occur every 2 weeks unless critical patches, I can't guarantee that I will immediately bump the miner version because I do have a life outside of GitHub.
+
+##### DAG-size Update
+DAG-size updates will occur every week, and these updates are done automatically by GitHub Actions.
+
 #### Where can I download SaladBind?
 You can download SaladBind on [GitHub](https://github.com/EvadeMaster/UnstableBind/releases). If you use macOS or Linux, please also read the [special installation instructions](https://github.com/EvadeMaster/UnstableBind#installation).
 
