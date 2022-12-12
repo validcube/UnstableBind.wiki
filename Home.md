@@ -8,7 +8,7 @@ See https://github.com/EvadeMaster/UnstableBind/wiki/Settings for explaining wha
 ## ⚠️ Important
 
 ### When will UnstableBind reach end-of-life?
-UnstableBind will be archived on January 1st, 2023.
+UnstableBind will not be archiving anytime soon! This program will be active in development until Jan 1st 2023, After Jan 1st 2023, the branch will enter LTS or Long-Term-Support phase where I will continue to update the program without adding new features (only bug fixes or critical security fixes)
 
 ## 📞 Contact
 You can contact me via the email below.
