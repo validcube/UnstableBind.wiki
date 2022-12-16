@@ -9,7 +9,7 @@ None
 | 🔁 Merge announcement with changelog | General | Merge announcement with changelog by changing `next-changelog` value |
 | 🔐 Hash check | Security | Improve the security by introducing a hash checker to SaladBind, this feature was originally a WIP feature currently developing by SaladBind contributors. |
 | 📦 Advanced Arguments Preset | General | Introduce present to the general user by allowing them to set argument preset without having to visit the documentation |
-| 🎨 Custom Discord Rich Presence | Customisability |
+| 🎨 Custom Discord Rich Presence | Customisability | This allow the general user to customise their RPC to their liking, this feature was also originally a WIP currently developing by UnstableBind contributor. |
 
 ### Category
 There are currently 5 categories to categorise the experiments.
