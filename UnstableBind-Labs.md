@@ -1,0 +1,43 @@
+Welcome to labs! This page shows you pre-release (or experimental) features that you might enjoy, and appreciate.
+
+## 🔥 Active pre-release experiments
+None
+
+## 📝 Planned pre-release experiments
+| 🧪 Experiments | 📝 Category |
+| --- | --- |
+| 🔁 Merge announcement with changelog | General |
+| 🔐 Hash check | Security |
+| 📦 Advanced Arguments Present | General |
+| 🎨 Custom Discord Rich Presence | Customisability |
+
+### Category
+There are currently 5 categories to categorise the experiments.
+
+📦 **General**
+
+> General enhancement aims to fix the general usability of the program, these enhancements are aims to achieve better user efficiency in achieving their goals.
+
+🛂 **Security**
+
+> Security enhancement aims to fix the security problem of the program, these enhancements will improve security and prevent malicious actors from disrupting the services.
+
+🎨 **Customisability**
+
+> Customisability is often classified as General enhancement, although these enhancements will allow users to customise the program to their liking, these enhancements will improve the overall feels of the program and *It also pretty 🥉 *.
+
+🥼 **Developer**
+
+> Developer is also often classified as General enhancement, these enhancements will allow developers to test out highly experimental features or improve their efficiency.
+
+🔥 **Critical**
+
+> This enhancements category is the dangerous classification, these enhancements are what you need to worry about as a contributor (and user as well) as this category includes breaking changes or major incompatibility with an older version.
+
+## 🚚 Past pre-release experiments*
+| 🧪 Experiments | 📝 Category | ⌛ Date | 🚚 Status |
+| --- | --- | -- | --|
+| 📢 Announcement | General | September 18th, 2022 | Shipped |
+| 🤖 DAG size improvement | Developer | November 19th, 2022 | Shipped |
+| 🔐 (partial) Migration to TLS pool | Security | December 9th, 2022 | Shipped |
+*This may include experiments that are not released to the `dev` branch or internally tested,
