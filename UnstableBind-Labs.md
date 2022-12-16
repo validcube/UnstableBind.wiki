@@ -4,12 +4,12 @@ Welcome to labs! This page shows you pre-release (or experimental) features that
 None
 
 ## 📝 Planned pre-release experiments
-| 🧪 Experiments | 📝 Category | 📜 Description |
-| --- | --- | --- |
-| 🔁 Merge announcement with changelog | General | Merge announcement with changelog by changing `next-changelog` value |
-| 🔐 Hash check | Security | Improve the security by introducing a hash checker to SaladBind, this feature was originally a WIP feature currently developing by SaladBind contributors. |
-| 📦 Advanced Arguments Preset | General | Introduce present to the general user by allowing them to set argument preset without having to visit the documentation |
-| 🎨 Custom Discord Rich Presence | Customisability | This allow the general user to customise their RPC to their liking, this feature was also originally a WIP currently developing by UnstableBind contributor. |
+| 📃 Number | 🧪 Experiments | 📝 Category | 📜 Description |
+| --- | --- | --- | --- |
+| No. 4 | 🔁 Merge announcement with changelog | General | Merge announcement with changelog by changing `next-changelog` value |
+| Not declared | 🔐 Hash check | Security | Improve the security by introducing a hash checker to SaladBind, this feature was originally a WIP feature currently developing by SaladBind contributors. |
+| Not declared | 📦 Advanced Arguments Preset | General | Introduce present to the general user by allowing them to set argument preset without having to visit the documentation |
+| Not declared | 🎨 Custom Discord Rich Presence | Customisability | This allow the general user to customise their RPC to their liking, this feature was also originally a WIP currently developing by UnstableBind contributor. |
 
 ### Category
 There are currently 5 categories to categorise the experiments.
@@ -35,10 +35,10 @@ There are currently 5 categories to categorise the experiments.
 > This enhancements category is the dangerous classification, these enhancements are what you need to worry about as a contributor (and user as well) as this category includes breaking changes or major incompatibility with an older version.
 
 ## 🚚 Past pre-release experiments*
-| 🧪 Experiments | 📝 Category | ⌛ Date | 🚚 Status |
-| --- | --- | -- | --|
-| 📢 Announcement | General | September 18th, 2022 | Shipped |
-| 🤖 DAG size improvement | Developer | November 19th, 2022 | Shipped |
-| 🔐 (partial) Migration to TLS pool | Security | December 9th, 2022 | Shipped |
+| 📃 Number | 🧪 Experiments | 📝 Category | ⌛ Date | 🚚 Status |
+| --- | --- | --- | --- | --- |
+| No. 1 | 📢 Announcement | General | September 18th, 2022 | Shipped |
+| No. 2 | 🤖 DAG size improvement | Developer | November 19th, 2022 | Shipped |
+| No. 3 | 🔐 (partial) Migration to TLS pool | Security | December 9th, 2022 | Shipped |
 
 *This may include experiments that are not released to the `dev` branch as well as internally tested one.
