@@ -24,7 +24,7 @@ There are currently 5 categories to categorise the experiments.
 
 🎨 **Customisability**
 
-> Customisability is often classified as General enhancement, although these enhancements will allow users to customise the program to their liking, these enhancements will improve the overall feels of the program and *It also pretty 🥉 *.
+> Customisability is often classified as General enhancement, although these enhancements will allow users to customise the program to their liking, these enhancements will improve the overall feels of the program.
 
 🥼 **Developer**
 
