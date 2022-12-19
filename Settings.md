@@ -1,7 +1,19 @@
-## Configure SaladBind
+## ⚙️ Configure SaladBind
 
 ### Update Miner Details
+<details>
+<summary>Info</summary>
+
 * Input: string
+
+ <details>
+ <summary>Developer Info</summary>
+
+* Reconfigure miner details.
+
+ </details>
+
+</details>
 
 This option is pretty much self-explanatory, this option will allow you to reconfigure your Miner Details.
 
@@ -22,7 +34,7 @@ This option is pretty much self-explanatory, this option will allow you to recon
 
 Enabling this will allow SaladBind or other derivatives (like this one!) to share Discord Activity.
 
-## Debug Settings
+## 🔥 Debug Settings
 
 ### Bypass GPU Checks
 <details>
