@@ -1,12 +1,13 @@
 Welcome to labs! This page shows you pre-release (or experimental) features that you might enjoy, and appreciate.
 
 ## 🔥 Active pre-release experiments
-None
+| 📃 Number | 🧪 Experiments | 📝 Category | 📜 Description |
+| --- | --- | --- | --- |
+| No. 4 | 🔁 Merge announcement with changelog | General | Merge announcement with changelog by changing `next-changelog` value |
 
 ## 📝 Planned pre-release experiments
 | 📃 Number | 🧪 Experiments | 📝 Category | 📜 Description |
 | --- | --- | --- | --- |
-| No. 4 | 🔁 Merge announcement with changelog | General | Merge announcement with changelog by changing `next-changelog` value |
 | Not declared | 🔐 Hash check | Security | Improve the security by introducing a hash checker to SaladBind, this feature was originally a WIP feature currently developing by SaladBind contributors. |
 | Not declared | 📦 Advanced Arguments Preset | General | Introduce present to the general user by allowing them to set argument preset without having to visit the documentation |
 | Not declared | 🎨 Custom Discord Rich Presence | Customisability | This allow the general user to customise their RPC to their liking, this feature was also originally a WIP currently developed by an UnstableBind contributor. |
