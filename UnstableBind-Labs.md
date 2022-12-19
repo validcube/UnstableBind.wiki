@@ -41,7 +41,7 @@ There are currently 5 categories to categorise the experiments.
 | 📃 Number | 🧪 Experiments | 📝 Category | ⌛ Date | 🚚 Status |
 | --- | --- | --- | --- | --- |
 | No. 1 | 📢 Announcement | General | September 18th, 2022 | Shipped |
-| No. 2 | 🤖 DAG size improvement | Developer | November 19th, 2022 | Shipped |
-| No. 3 | 🔐 (partial) Migration to TLS pool | Security | December 9th, 2022 | Shipped |
+| No. 2 | 🤖 DAG size command improvement | Developer | November 19th, 2022 | Shipped |
+| No. 3 | 🔐 (partial) Migration to SSL pool | Security | December 9th, 2022 | Shipped |
 
 *This may include experiments that are not released to the `dev` branch as well as internally tested one.
