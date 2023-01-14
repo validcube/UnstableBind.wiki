@@ -16,26 +16,27 @@ Miner | Supported algorithms | Supported brands | Developer fees*
 T-Rex | Ethash, Etchash, KawPow | NVIDIA | 1%
 NBMiner | Ethash, Etchash, KawPow, BeamV3 | AMD, NVIDIA | 1% Et(c)hash, 2% others
 TeamRedMiner | Ethash, Etchash, KawPow | AMD | 1% Et(c)hash, 2% KawPow
-lolMiner | EQUI144_5 | AMD, NVIDIA | 1%
-XMrig | KawPow, RandomX (CPU), Ghostrider | Any | 1%
+lolMiner | EQUI144_5, kaspa | AMD, NVIDIA | 1%
+XMRig | KawPow, RandomX (CPU), Ghostrider | Any | 1%
 
 *Refers to how much of your mining rewards go to the developers of the miners.
 
 ## 🪙 Algorithms
 
-Keep in mind that if you have an LHR (Lite Hash Rate) GPU, these recommendations may not apply.
+Keep in mind that these recommendations may not apply if you have an LHR (Lite Hash Rate) GPU on a GPU driver lower than 522.25, these recommendations may not apply.
 
 * Over 8GB of VRAM: Octopus
 * 4-7GB of VRAM: KawPow (Ravencoin)
 * 3-6GB of VRAM: Etchash (Ethereum Classic)
 * 2GB of VRAM: EQUI144_5 (Bitcoin Gold)
+* 1GB of VRAM: kaspa
 
 ## 💻 Pools
 ### Prohashing
 Prohashing is recommended if you have it as an option. It has stable earnings and quick updates, and it is the primary pool used by Salad. You will get spikes from Ethereum gas spikes.
 
 ### NiceHash
-NiceHash is good if you know you're going to be mining for short periods of time instead of having long mining sessions.
+NiceHash is good if you know you will be mining for short periods instead of having long mining sessions.
 
 ### Ethermine
 Good for longer sessions. Earnings can be unstable. Can take up to 30 minutes for earnings to start appearing on Salad.
