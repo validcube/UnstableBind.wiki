@@ -1,9 +1,7 @@
 Welcome to labs! This page shows you pre-release (or experimental) features that you might enjoy, and appreciate.
 
 ## 🔥 Active pre-release experiments
-| 📃 Number | 🧪 Experiments | 📝 Category | 📜 Description |
-| --- | --- | --- | --- |
-| No. 4 | 🔁 Merge announcement with changelog | General | Merge announcement with changelog by changing `next-changelog` value |
+`None`
 
 ## 📝 Planned pre-release experiments
 | 📃 Number | 🧪 Experiments | 📝 Category | 📜 Description |
@@ -43,5 +41,6 @@ There are currently 5 categories to categorise the experiments.
 | No. 1 | 📢 Announcement | General | September 18th, 2022 | Shipped |
 | No. 2 | 🤖 DAG size command improvement | Developer | November 19th, 2022 | Shipped |
 | No. 3 | 🔐 (partial) Migration to SSL pool | Security | December 9th, 2022 | Shipped |
+| No. 4 | 🔁 Merge announcement with changelog | General | January 14th, 2023 | Shipped |
 
-*This may include experiments that are not released to the `dev` branch as well as internally tested one.
+*This may include experiments that are not released to the `dev` branch as well as internally tested ones.
