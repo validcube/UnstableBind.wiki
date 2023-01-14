@@ -33,12 +33,18 @@ Keep in mind that these recommendations may not apply if you have an LHR (Lite H
 
 ## 💻 Pools
 ### Prohashing
+![Security](https://img.shields.io/badge/%F0%9F%94%92%20Security-%E2%9A%A0%EF%B8%8F%20TLS-yellow)
+
 Prohashing is recommended if you have it as an option. It has stable earnings and quick updates, and it is the primary pool used by Salad. You will get spikes from Ethereum gas spikes.
 
 ### NiceHash
+![Security](https://img.shields.io/badge/%F0%9F%94%92%20Security-%F0%9F%9B%A1%EF%B8%8F%20SSL-brightgreen)
+
 NiceHash is good if you know you will be mining for short periods instead of having long mining sessions.
 
 ### Ethermine
+![Security](https://img.shields.io/badge/%F0%9F%94%92%20Security-%F0%9F%9B%A1%EF%B8%8F%20SSL-brightgreen)
+
 Good for longer sessions. Earnings can be unstable. Can take up to 30 minutes for earnings to start appearing on Salad.
 
 ## 🌐 Region
