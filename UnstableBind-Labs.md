@@ -17,23 +17,23 @@ There are currently 5 categories to categorise the experiments.
 
 📦 **General**
 
-> General enhancement aims to fix the general usability of the program, these enhancements are aims to achieve better user efficiency in achieving their goals.
+> General enhancement aims to improve the overall usability of the program. These enhancements are aimed at achieving better user efficiency in accomplishing their goals.
 
 🛂 **Security**
 
-> Security enhancement aims to fix the security problem of the program, these enhancements will improve security and prevent malicious actors from disrupting the services.
+> Security enhancement aims to fix the security problem of the program. These enhancements will improve security and prevent malicious actors from disrupting the services.
 
 🎨 **Customisability**
 
-> Customisability is often classified as General enhancement, although these enhancements will allow users to customise the program to their liking, these enhancements will improve the overall feels of the program.
+> Customisability is often classified as a general enhancement. Although these enhancements allow users to customise the program to their liking, they also improve the overall feel of the program.
 
 🥼 **Developer**
 
-> Developer is also often classified as General enhancement, these enhancements will allow developers to test out highly experimental features or improve their efficiency.
+> Developers are often classified as general enhancers, and these enhancements allow them to test highly experimental features or improve their efficiency.
 
 🔥 **Critical**
 
-> This enhancements category is the dangerous classification, these enhancements are what you need to worry about as a contributor (and user as well) as this category includes breaking changes or major incompatibility with an older version.
+> The 'Critical' category is a dangerous classification. As a contributor (and user), you need to worry about these enhancements since this category includes breaking changes or major incompatibility with older versions.
 
 ## 🚚 Past pre-release experiments*
 | 📃 Number | 🧪 Experiments | 📝 Category | ⌛ Date | 🚚 Status |
