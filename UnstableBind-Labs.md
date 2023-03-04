@@ -6,7 +6,7 @@ Welcome to labs! This page shows you pre-release (or experimental) features that
 ## 📝 Planned pre-release experiments
 | 📃 Number | 🧪 Experiments | 📝 Category | 📜 Description |
 | --- | --- | --- | --- |
-| ์No.5 | 🔐 Updater Hash check | Security | Improve the security by introducing a checksum check to SaladBind on `update`, this verifies the program integrity. |
+| No.5 | 🔐 Updater Hash check | Security | Improve the security by introducing a checksum check to SaladBind on `update`, this verifies the program integrity. |
 | Not declared | 📦 Advanced Arguments Preset | General | Introduce present to the general user by allowing them to set argument preset without having to visit the documentation |
 | Not declared | 🎨 Custom Discord Rich Presence | Customisability | This allow the general user to customise their RPC to their liking, this feature was also originally a WIP currently developed by an UnstableBind contributor. |
 
