@@ -8,13 +8,13 @@ See https://github.com/EvadeMaster/UnstableBind/wiki/Settings for explaining wha
 ## ⚠️ Important
 
 ### When will UnstableBind reach end-of-life?
-UnstableBind will not be archiving anytime soon! This program will be active in development until Jan 1st 2023, After Jan 1st 2023, the branch will enter LTS or Long-Term-Support phase where I will continue to update the program without adding new features (only bug fixes or critical security fixes)
+This repository will be reaching End-of-Life, (DAG, Security fixes until Jan 1st 2024)
 
 ## 📞 Contact
 You can contact me via the email below.
 
 ### For general inquiries
-ℹ️ I will respond to you, usually in under a week, Don't contact me under legalese inquiries because I *probably* guarantee I won't respond assuming my email isn't being spammed.
+ℹ️ I will respond to you, usually in under a week, don't contact me under legalese inquiries because I *probably* guarantee I won't respond assuming my email isn't being spammed.
 
 Public email: havefunrich@outlook.com
 
