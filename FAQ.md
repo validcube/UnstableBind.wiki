@@ -7,7 +7,7 @@ This content is licensed under `CC-BY-SA 4.0` https://creativecommons.org/licens
 ## ⚠️ Important
 
 ### When will UnstableBind reach end-of-life?
-UnstableBind will not be archiving anytime soon! This program will be active in development until Jan 1st 2023, After Jan 1st 2023, the branch will enter LTS or Long-Term-Support phase where I will continue to update the program without adding new features (only bug fixes or critical security fixes)
+This repository will be reaching End-of-Life, (DAG, Security fixes until Jan 1st 2024)
 
 ### This page contains a link to an external site.
 
