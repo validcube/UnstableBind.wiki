@@ -15,7 +15,7 @@ This repository will be reaching End-of-Life, (DAG, Security fixes until Jan 1st
 
 #### When will the update occur?
 ##### Software Update
-UnstableBind has reached the "Maintenance" state, this state is when I won't be focusing on adding features, but instead focusing on maintaining the software. although If I was to release it, it would usually be every 2 weeks.
+UnstableBind will be releasing new updates when security issues are found.
 
 ##### Miner Update
 Miner updates will occur every 2 weeks unless critical patches, I can't guarantee that I will immediately bump the miner version because I do have a life outside of GitHub.
